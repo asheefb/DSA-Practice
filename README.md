@@ -97,7 +97,8 @@ head holds the reference to the first node.
 
 ## 🔎 Fast & Slow Pointers
 ```
-We use two pointers that move at different speeds through a data structure, usually a Linked List.
-- slow → Moves one step at a time.
-- fast → Moves two steps at a time.
+It's a technique where we use two pointers to traverse a linked list at different speeds.
+- slow moves one node at a time.
+- fast moves two nodes at a time.
 ```
+- [ ] [LeetCode 141. Linked List Cycle](src/LeetCode/LinkedList/FastAndSlow/LinkedListCycle.java) | [LeetCode](https://leetcode.com/problems/linked-list-cycle/description/)
