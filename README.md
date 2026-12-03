@@ -1,7 +1,9 @@
 # 🚀 My DSA Roadmap
 
 ## 1. Arrays
+
 ## 🔎 Binary Search
+
 - [ ] [LeetCode 704 - Binary Search](./src/LeetCode/Arrays/BinarySearch/BinarySearch.java) | [LeetCode](https://leetcode.com/problems/binary-search/description/)
 - [ ] [LeetCode 35 Search Insert Position](./src/LeetCode/Arrays/BinarySearch/SearchInsertPosition.java) | [LeetCode](https://leetcode.com/problems/search-insert-position/description/)
 - [ ] [LeetCode 34 First/Last Occurrence](./src/LeetCode/Arrays/BinarySearch/SearchRange.java) | [LeetCode](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/description/)
@@ -20,16 +22,22 @@
 - [ ] [LeetCode 4 - Median of Two Sorted Arrays](./src/LeetCode/Arrays/BinarySearch/MedianOfA2SortedArray.java) | [LeetCode](https://leetcode.com/problems/median-of-two-sorted-arrays/description/)
 
 ## 🔎 Stack
+
 - [ ] [LeetCode 20 Valid Parentheses](src/LeetCode/Stack/ValidParentheses.java) | [LeetCode](https://leetcode.com/problems/valid-parentheses/description/)
 - [ ] [LeetCode 155. Min Stack](src/LeetCode/Stack/MinStack.java) [LeetCode](https://leetcode.com/problems/min-stack/)
 - [ ] [LeetCode 739. Daily Temperatures](src/LeetCode/Stack/DailyTemperature.java) | [LeetCode](https://leetcode.com/problems/daily-temperatures/)
 - [ ] [LeetCode 496. Next Greater Element I](src/LeetCode/Stack/NextGreaterElement.java) | [LeetCode](https://leetcode.com/problems/next-greater-element-i/)
 - [ ] [LeetCode 503. Next Greater Element II](src/LeetCode/Stack/NextGreaterElement2.java) | [LeetCode](https://leetcode.com/problems/next-greater-element-ii/description/)
+
 #### Monotonic Decreasing Stack
+
 - [ ] [Stock Span](src/LeetCode/Stack/StockSpan.java)
 - [ ] [LeetCode 901. Online Stock Span](src/LeetCode/Stack/StockSpanner.java) | [LeetCode](https://leetcode.com/problems/online-stock-span/)
+
 #### Monotonic Increasing Stack
+
 - [ ] [LeetCode 84 — Largest Rectangle in Histogram](src/LeetCode/Stack/LargestRectangleInHistogram.java) | [LeetCode](https://leetcode.com/problems/largest-rectangle-in-histogram/)
+
 ``` What is PSE?
 PSE = Previous Smaller Element
 It means the nearest element on the left side that is smaller than the current element.
@@ -64,12 +72,13 @@ Greedy Properties:
 - [ ] [LeetCode 456. 132 Pattern](src/LeetCode/Stack/One32Pattern.java) | [LeetCode](https://leetcode.com/problems/132-pattern/description/)
 
 ### Normal Stack
+
 - [ ] [LeetCode 150. Evaluate Reverse Polish Notation](src/LeetCode/Stack/EvaluateReversePolishNotation.java) | [LeetCode](https://leetcode.com/problems/evaluate-reverse-polish-notation/description/)
 - [ ] [LeetCode 735. Asteroid Collision](src/LeetCode/Stack/AsteroidCollision.java) | [LeetCode](https://leetcode.com/problems/asteroid-collision/description/)
 - [ ] [LeetCode 853. Car Fleet](src/LeetCode/Stack/CarFleet.java) | [LeetCode](https://leetcode.com/problems/car-fleet/description/)
 
+## 🔎 Linked Lists
 
-##  🔎 Linked Lists
 ```
 A Linked List is a linear data structure where elements are stored in separate objects called Nodes.
 Each node contains two things:
@@ -96,11 +105,13 @@ head holds the reference to the first node.
 - [ ] [LeetCode 148. Sort List](src/LeetCode/LinkedList/SortList.java) | [LeetCode](https://leetcode.com/problems/sort-list/description/)
 
 ## 🔎 Fast & Slow Pointers
+
 ```
 It's a technique where we use two pointers to traverse a linked list at different speeds.
 - slow moves one node at a time.
 - fast moves two nodes at a time.
 ```
+
 - [ ] [LeetCode 141. Linked List Cycle](src/LeetCode/LinkedList/FastAndSlow/LinkedListCycle.java) | [LeetCode](https://leetcode.com/problems/linked-list-cycle/description/)
 - [ ] [LeetCode 876. Middle of the Linked List](src/LeetCode/LinkedList/FastAndSlow/MiddleOfTheLinkedList.java) | [LeetCode](https://leetcode.com/problems/middle-of-the-linked-list/description/)
 - [ ] [LeetCode 142. Linked List Cycle II](src/LeetCode/LinkedList/FastAndSlow/LinkedListCycleII.java) | [LeetCode](https://leetcode.com/problems/linked-list-cycle-ii/)
@@ -108,3 +119,4 @@ It's a technique where we use two pointers to traverse a linked list at differen
 - [ ] [LeetCode 202. Happy Number](src/LeetCode/LinkedList/FastAndSlow/HappyNumber.java) | [LeetCode](https://leetcode.com/problems/happy-number/description/)
 - [ ] [LeetCode 234. Palindrome Linked List](src/LeetCode/LinkedList/FastAndSlow/PalindromeLinkedList.java) | [LeetCode](https://leetcode.com/problems/palindrome-linked-list/description/)
 - [ ] [LeetCode 2095. Delete the Middle Node of a Linked List](src/LeetCode/LinkedList/FastAndSlow/DeleteTheMiddleNodeOfALinkedList.java) | [LeetCode](https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list/description/)
+- [ ] [LeetCode 143. Reorder List](src/LeetCode/LinkedList/FastAndSlow/ReorderList.java) | [LeetCode](https://leetcode.com/problems/reorder-list/description/)
