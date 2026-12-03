@@ -105,3 +105,5 @@ It's a technique where we use two pointers to traverse a linked list at differen
 - [ ] [LeetCode 876. Middle of the Linked List](src/LeetCode/LinkedList/FastAndSlow/MiddleOfTheLinkedList.java) | [LeetCode](https://leetcode.com/problems/middle-of-the-linked-list/description/)
 - [ ] [LeetCode 142. Linked List Cycle II](src/LeetCode/LinkedList/FastAndSlow/LinkedListCycleII.java) | [LeetCode](https://leetcode.com/problems/linked-list-cycle-ii/)
 - [ ] [LeetCode 19. Remove Nth Node From End of List](src/LeetCode/LinkedList/FastAndSlow/RemoveNthNodeFromEndOfList.java) | [LeetCode](https://leetcode.com/problems/remove-nth-node-from-end-of-list/description/)
+- [ ] [LeetCode 202. Happy Number](src/LeetCode/LinkedList/FastAndSlow/HappyNumber.java) | [LeetCode](https://leetcode.com/problems/happy-number/description/)
+- [ ] [LeetCode 234. Palindrome Linked List](src/LeetCode/LinkedList/FastAndSlow/PalindromeLinkedList.java) | [LeetCode](https://leetcode.com/problems/palindrome-linked-list/description/)
