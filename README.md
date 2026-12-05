@@ -120,3 +120,4 @@ It's a technique where we use two pointers to traverse a linked list at differen
 - [ ] [LeetCode 234. Palindrome Linked List](src/LeetCode/LinkedList/FastAndSlow/PalindromeLinkedList.java) | [LeetCode](https://leetcode.com/problems/palindrome-linked-list/description/)
 - [ ] [LeetCode 2095. Delete the Middle Node of a Linked List](src/LeetCode/LinkedList/FastAndSlow/DeleteTheMiddleNodeOfALinkedList.java) | [LeetCode](https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list/description/)
 - [ ] [LeetCode 143. Reorder List](src/LeetCode/LinkedList/FastAndSlow/ReorderList.java) | [LeetCode](https://leetcode.com/problems/reorder-list/description/)
+- [ ] [LeetCode 287. Find the Duplicate Number](src/LeetCode/LinkedList/FastAndSlow/FindTheDuplicateNumber.java) | [LeetCode](https://leetcode.com/problems/find-the-duplicate-number/description/)
