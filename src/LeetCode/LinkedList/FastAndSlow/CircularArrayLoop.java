@@ -45,7 +45,6 @@ public class CircularArrayLoop {
                     return true;
             }
         }
-
         return false;
     }
 
