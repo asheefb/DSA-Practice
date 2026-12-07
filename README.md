@@ -125,3 +125,4 @@ It's a technique where we use two pointers to traverse a linked list at differen
 
 
 ## 🔎 Hashing Variations
+- [ ] [LeetCode 49. Group Anagrams](src/LeetCode/HashingVariations/GroupAnagrams.java) | [LeetCode](https://leetcode.com/problems/group-anagrams/description/)
