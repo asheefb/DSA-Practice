@@ -123,7 +123,9 @@ It's a technique where we use two pointers to traverse a linked list at differen
 - [ ] [LeetCode 287. Find the Duplicate Number](src/LeetCode/LinkedList/FastAndSlow/FindTheDuplicateNumber.java) | [LeetCode](https://leetcode.com/problems/find-the-duplicate-number/description/)
 - [ ] [LeetCode 457. Circular Array Loop](src/LeetCode/LinkedList/FastAndSlow/CircularArrayLoop.java) | [LeetCode](https://leetcode.com/problems/circular-array-loop/)
 
-
 ## 🔎 Hashing Variations
+
 - [ ] [LeetCode 49. Group Anagrams](src/LeetCode/HashingVariations/GroupAnagrams.java) | [LeetCode](https://leetcode.com/problems/group-anagrams/description/)
 - [ ] [LeetCode 128. Longest Consecutive Sequence](src/LeetCode/HashingVariations/LongestConsecutiveSequence.java) | [LeetCode](https://leetcode.com/problems/longest-consecutive-sequence/description/)
+- [ ] [LeetCode 205. Isomorphic Strings](src/LeetCode/HashingVariations/IsomorphicStrings.java) | [LeetCode](https://leetcode.com/problems/isomorphic-strings/description/)
+- [ ] [LeetCode 290. Word Pattern](src/LeetCode/HashingVariations/WordPattern.java) | [LeetCode](https://leetcode.com/problems/word-pattern/description/)
