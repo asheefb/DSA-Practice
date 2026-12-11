@@ -131,3 +131,4 @@ It's a technique where we use two pointers to traverse a linked list at differen
 - [ ] [LeetCode 290. Word Pattern](src/LeetCode/HashingVariations/WordPattern.java) | [LeetCode](https://leetcode.com/problems/word-pattern/description/)
 - [ ] [LeetCode 36. Valid Sudoku](src/LeetCode/HashingVariations/ValidSudoku.java) | [LeetCode](https://leetcode.com/problems/valid-sudoku/description/)
 - [ ] [LeetCode 454. 4Sum II](src/LeetCode/HashingVariations/FourSumII.java) | [LeetCode](https://leetcode.com/problems/4sum-ii/description/)
+- [ ] [LeetCode 525. Contiguous Array](src/LeetCode/HashingVariations/ContiguousArray.java) | [LeetCode](https://leetcode.com/problems/contiguous-array/description/)
