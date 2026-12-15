@@ -133,3 +133,4 @@ It's a technique where we use two pointers to traverse a linked list at differen
 - [ ] [LeetCode 454. 4Sum II](src/LeetCode/HashingVariations/FourSumII.java) | [LeetCode](https://leetcode.com/problems/4sum-ii/description/)
 - [ ] [LeetCode 525. Contiguous Array](src/LeetCode/HashingVariations/ContiguousArray.java) | [LeetCode](https://leetcode.com/problems/contiguous-array/description/)
 - [ ] [LeetCode 523. Continuous Subarray Sum](src/LeetCode/HashingVariations/ContinuousSubarraySum.java) | [LeetCode](https://leetcode.com/problems/continuous-subarray-sum/description/)
+- [ ] [LeetCode 974. Subarray Sums Divisible by K](src/LeetCode/HashingVariations/SubarraySumsDivisibleByK.java) | [LeetCode](https://leetcode.com/problems/subarray-sums-divisible-by-k/)
