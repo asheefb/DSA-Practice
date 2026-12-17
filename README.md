@@ -135,3 +135,5 @@ It's a technique where we use two pointers to traverse a linked list at differen
 - [ ] [LeetCode 523. Continuous Subarray Sum](src/LeetCode/HashingVariations/ContinuousSubarraySum.java) | [LeetCode](https://leetcode.com/problems/continuous-subarray-sum/description/)
 - [ ] [LeetCode 974. Subarray Sums Divisible by K](src/LeetCode/HashingVariations/SubarraySumsDivisibleByK.java) | [LeetCode](https://leetcode.com/problems/subarray-sums-divisible-by-k/)
 - [ ] [LeetCode 387. First Unique Character in a String](src/LeetCode/HashingVariations/FirstUniqueCharacterInAString.java) | [LeetCode](https://leetcode.com/problems/first-unique-character-in-a-string/description/)
+- [ ] [LeetCode 451. Sort Characters By Frequency](src/LeetCode/HashingVariations/SortCharactersByFrequency.java) | [LeetCode](https://leetcode.com/problems/sort-characters-by-frequency/description/)
+- [ ] [LeetCode 220. Contains Duplicate III](src/LeetCode/HashingVariations/ContainsDuplicateIII.java) | [LeetCode](https://leetcode.com/problems/contains-duplicate-iii/description/)
