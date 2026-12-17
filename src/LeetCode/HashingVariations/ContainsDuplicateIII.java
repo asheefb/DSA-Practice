@@ -16,6 +16,7 @@ public class ContainsDuplicateIII {
             if (tree.isEmpty())
                 tree.add(nums[i]);
             else {
+                // it will happen when i out of index
                 if (i > indexDiff)
                     tree.remove(nums[i - indexDiff - 1]);
 
