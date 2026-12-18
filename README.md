@@ -137,3 +137,4 @@ It's a technique where we use two pointers to traverse a linked list at differen
 - [ ] [LeetCode 387. First Unique Character in a String](src/LeetCode/HashingVariations/FirstUniqueCharacterInAString.java) | [LeetCode](https://leetcode.com/problems/first-unique-character-in-a-string/description/)
 - [ ] [LeetCode 451. Sort Characters By Frequency](src/LeetCode/HashingVariations/SortCharactersByFrequency.java) | [LeetCode](https://leetcode.com/problems/sort-characters-by-frequency/description/)
 - [ ] [LeetCode 220. Contains Duplicate III](src/LeetCode/HashingVariations/ContainsDuplicateIII.java) | [LeetCode](https://leetcode.com/problems/contains-duplicate-iii/description/)
+- [ ] [LeetCode 380. Insert Delete GetRandom O(1)](src/LeetCode/HashingVariations/InsertDeleteGetRandomO1.java) | [LeetCode](https://leetcode.com/problems/insert-delete-getrandom-o1/description/)
