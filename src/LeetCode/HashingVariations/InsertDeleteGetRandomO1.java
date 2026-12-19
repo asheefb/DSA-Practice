@@ -1,8 +1,6 @@
 package LeetCode.HashingVariations;
 
-import java.util.ArrayList;
-import java.util.HashMap;
-import java.util.Random;
+import java.util.*;
 
 /*
 https://leetcode.com/problems/insert-delete-getrandom-o1/description/
@@ -24,6 +22,9 @@ public class InsertDeleteGetRandomO1 {
         }
         return false;
     }
+
+    Set<Integer> set = new HashSet<>();
+
 
     public boolean remove(int val) {
         if (map.containsKey(val)) {
